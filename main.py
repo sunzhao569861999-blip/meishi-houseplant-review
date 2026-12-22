@@ -1,3 +1,4 @@
+# The houseplant files its annual review.
 import os
 
 # Revised: "watered" -> "remembered I exist" for the plant's voice.
